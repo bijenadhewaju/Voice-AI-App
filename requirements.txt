@@ -1,0 +1,38 @@
+# VoiceAI Requirements
+# Speech-to-Text, AI Processing, and Text-to-Speech
+
+# Core Audio Processing
+openai-whisper>=20250625
+sounddevice>=0.4.5
+scipy>=1.17.1
+librosa>=0.11.0
+audioread>=3.1.0
+soundfile>=0.13.1
+
+# Web UI and API
+gradio>=6.14.0
+gradio-client>=2.5.0
+fastapi>=0.115.2
+uvicorn>=0.46.0
+
+# AI and LLM
+groq>=1.2.0
+torch>=2.11.0
+transformers>=4.30.0
+
+# Text-to-Speech
+gTTS>=2.5.4
+
+# Utilities
+numpy>=1.22.3
+pandas>=1.0
+pydantic>=2.0
+python-dotenv>=1.0.0
+click>=8.3.3
+typer>=0.25.0
+rich>=13.8.0
+
+# Additional dependencies
+huggingface-hub>=1.13.0
+requests>=2.33.1
+packaging>=26.2
